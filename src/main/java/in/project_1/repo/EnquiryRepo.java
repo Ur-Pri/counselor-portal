@@ -1,6 +1,6 @@
-package in.ashokit.repo;
+package in.project_1.repo;
 
-import in.ashokit.entity.Enquiry;
+import in.project_1.entity.Enquiry;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

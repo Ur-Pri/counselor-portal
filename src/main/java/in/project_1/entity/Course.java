@@ -1,4 +1,4 @@
-package in.ashokit.entity;
+package in.project_1.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

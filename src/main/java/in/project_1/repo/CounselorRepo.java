@@ -1,6 +1,6 @@
-package in.ashokit.repo;
+package in.project_1.repo;
 
-import in.ashokit.entity.Counselor;
+import in.project_1.entity.Counselor;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

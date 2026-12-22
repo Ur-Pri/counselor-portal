@@ -1,4 +1,4 @@
-package in.ashokit;
+package in.project_1;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
