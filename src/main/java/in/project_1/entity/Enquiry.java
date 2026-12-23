@@ -4,6 +4,8 @@ import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.UpdateTimestamp;
 
 import java.time.LocalDate;
 
@@ -28,6 +30,8 @@ public class Enquiry {
      @ManyToOne
      @JoinColumn(name = "counselor_id")
      private Counselor counselor;
+     @CreationTimestamp
      private LocalDate createdAt;
+     @UpdateTimestamp
      private LocalDate updatedAt;
 }

@@ -28,7 +28,7 @@ public class ConselorServiceImpl implements CounselorService{
         Map<String,Long> map = list.stream()
                 .collect(Collectors.groupingBy(Enquiry::getEnqStatus , Collectors.counting()));
         int newEnqs = map.getOrDefault("NEW",0l).intValue();
-        int enrollEnqs = map.getOrDefault("ENROLL",0L).intValue();
+        int enrollEnqs = map.getOrDefault("ENROLLED",0L).intValue();
         int lostEnqs = map.getOrDefault("LOST",0L).intValue();
         DashboardResponseDto dto = new DashboardResponseDto();
         dto.setTotalEnqs(totalEnq);

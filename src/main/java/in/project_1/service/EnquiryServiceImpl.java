@@ -89,7 +89,7 @@ public class EnquiryServiceImpl implements EnquiryService{
         enquiry.setClassMode(enquiryDto.getClassMode());
         enquiry.setEnqStatus(enquiryDto.getEnqStatus());
         enquiry.setStuName(enquiryDto.getStuName());
-        enquiry.setStuPho(enquiryDto.getStuPhno());
+        enquiry.setStuPho(enquiryDto.getStuPho());
         Course course = courseRepo.findById(enquiryDto.getCourseId()).get();
         enquiry.setCourse(course) ;
         enquiryRepo. save (enquiry) ;

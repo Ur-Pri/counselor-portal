@@ -11,7 +11,7 @@ public class EnquiryDto {
 
     private Integer enqId;
     private String stuName;
-    private String stuPhno;
+    private String stuPho;
     private String classMode;
     private Integer courseId;
     private String enqStatus;
